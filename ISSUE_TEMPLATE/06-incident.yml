@@ -1,0 +1,22 @@
+name: Incident / postmortem
+description: Production incident record (blameless)
+title: "[Incident] "
+labels: ["type:incident"]
+body:
+  - type: dropdown
+    id: severity
+    attributes: { label: Severity, options: [P0, P1, P2] }
+    validations: { required: true }
+  - type: textarea
+    id: impact
+    attributes: { label: Impact, description: "Who was affected, for how long, money/identity impact" }
+    validations: { required: true }
+  - type: textarea
+    id: timeline
+    attributes: { label: Timeline (UTC-3) }
+  - type: textarea
+    id: cause
+    attributes: { label: Root cause and contributing factors }
+  - type: textarea
+    id: actions
+    attributes: { label: Action items, value: "- [ ] Detection: \n- [ ] Prevention: \n- [ ] Sentinel coverage: " }

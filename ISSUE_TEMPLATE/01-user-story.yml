@@ -1,0 +1,43 @@
+name: User story
+description: User-facing increment with Gherkin acceptance criteria
+title: "[Story] "
+labels: ["type:story"]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: User story
+      description: As a <role>, I want <capability>, so that <benefit>. (English; quote UI copy in pt-BR)
+    validations: { required: true }
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: One scenario per behaviour.
+      value: |
+        **Scenario: <name>**
+        - **Given** <context>
+        - **When** <action>
+        - **Then** <observable outcome>
+    validations: { required: true }
+  - type: input
+    id: design
+    attributes: { label: Design link, description: "Figma frame (required for UI work)" }
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [api, mobile, web, backoffice, studio, payments, wallet, kyc, rooms, metering, moderation, agents, infra, edge, security, qa, observability, docs]
+    validations: { required: true }
+  - type: dropdown
+    id: risk
+    attributes: { label: Risk, multiple: true, options: [money, pii, none] }
+  - type: checkboxes
+    id: dor
+    attributes:
+      label: Definition of Ready
+      options:
+        - label: Acceptance criteria are testable
+        - label: Design linked (if UI)
+        - label: Size ≤ L
+        - label: Dependencies known

@@ -1,0 +1,1 @@
+{ "name": "Praora Go CI", "description": "Vet, race tests and govulncheck on the Praora runner VM.", "iconName": "go", "categories": ["Go"], "filePatterns": ["go.mod$"] }

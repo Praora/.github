@@ -1,0 +1,1 @@
+{ "name": "Praora Expo CI", "description": "Lint, typecheck, tests and expo-doctor for React Native apps.", "iconName": "react", "categories": ["TypeScript"], "filePatterns": ["app.json$"] }

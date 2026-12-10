@@ -1,0 +1,13 @@
+name: go-ci
+on: { pull_request: {}, push: { branches: [$default-branch] } }
+jobs:
+  test:
+    runs-on: [self-hosted, linux, praora]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - run: go vet ./...
+      - run: go test -race ./...
+      - run: go run golang.org/x/vuln/cmd/govulncheck@latest ./...

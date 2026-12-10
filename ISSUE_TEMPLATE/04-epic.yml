@@ -1,0 +1,20 @@
+name: Epic
+description: Large body of work split into stories (linked as sub-issues)
+title: "[Epic] "
+labels: ["type:epic"]
+body:
+  - type: textarea
+    id: goal
+    attributes: { label: Goal and success metric }
+    validations: { required: true }
+  - type: textarea
+    id: scope
+    attributes: { label: In scope / out of scope }
+  - type: textarea
+    id: exit
+    attributes:
+      label: Exit criteria
+      value: |
+        - [ ] All P0 stories closed
+        - [ ] Sentinel journeys green for 7 days on staging
+        - [ ] Threat review done (money / identity / moderation)

@@ -1,0 +1,24 @@
+name: Bug
+description: Something does not work as specified
+title: "[Bug] "
+labels: ["type:bug"]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: "Observed vs expected behaviour" }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: Steps to reproduce, value: "1. \n2. \n3. " }
+    validations: { required: true }
+  - type: dropdown
+    id: env
+    attributes: { label: Environment, options: [production, staging, dev] }
+    validations: { required: true }
+  - type: dropdown
+    id: severity
+    attributes: { label: Severity, options: ["P0 - money/safety/identity at risk", "P1 - core journey broken", "P2 - degraded", "P3 - cosmetic"] }
+    validations: { required: true }
+  - type: textarea
+    id: evidence
+    attributes: { label: Evidence, description: "Trace ID, request ID, logs (no personal data), screenshots with test data" }

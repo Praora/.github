@@ -1,0 +1,1 @@
+{ "name": "Praora Vite CI", "description": "Lint, typecheck, unit tests, build and Playwright E2E for React + Vite apps.", "iconName": "react", "categories": ["TypeScript"], "filePatterns": ["vite.config.(ts|js)$"] }

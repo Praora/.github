@@ -1,0 +1,17 @@
+name: ADR proposal
+description: Propose an architecture decision
+title: "[ADR] "
+labels: ["type:adr", "status:needs-decision"]
+body:
+  - type: textarea
+    id: context
+    attributes: { label: Context }
+    validations: { required: true }
+  - type: textarea
+    id: options
+    attributes: { label: Options considered, description: "Pros/cons, cost, risk" }
+    validations: { required: true }
+  - type: textarea
+    id: proposal
+    attributes: { label: Proposed decision }
+    validations: { required: true }
