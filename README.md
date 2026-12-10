@@ -10,6 +10,8 @@ This repository holds the public organisation profile and the defaults inherited
 | `PULL_REQUEST_TEMPLATE.md` | Default PR template |
 | `workflow-templates/` | Starter workflows for Go, React Native (Expo) and React + Vite |
 | `docs/ENGINEERING-STANDARDS.md` | Language policy, branching, commits, planning, DoR/DoD, review |
+| `docs/VISAO.md` | Product vision, flows and business model (pt-BR) |
+| `docs/TRACKING.md` | Issue model, labels, board, reporting and cadence |
 | `assets/` | Brand assets used by the profile |
 
 Technical content is written in English; product content in Portuguese (pt-BR).

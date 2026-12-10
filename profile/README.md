@@ -60,6 +60,7 @@ agrupada por milestone e priorizada no board do time.
 | Documento | O que cobre |
 |---|---|
 | [Visão do produto](https://github.com/Praora/.github/blob/main/docs/VISAO.md) | O que é a Praora, como funciona e o modelo de negócio |
+| [Como acompanhamos o trabalho](https://github.com/Praora/.github/blob/main/docs/TRACKING.md) | Issues, labels, board, definição de pronto e cadência |
 | [Padrões de engenharia](https://github.com/Praora/.github/blob/main/docs/ENGINEERING-STANDARDS.md) | Idioma, branches, commits, DoR/DoD e review |
 | [Segurança](https://github.com/Praora/.github/blob/main/SECURITY.md) | Como reportar vulnerabilidades |
 | [Contribuindo](https://github.com/Praora/.github/blob/main/CONTRIBUTING.md) | Fluxo de contribuição |
