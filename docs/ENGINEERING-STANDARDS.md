@@ -58,7 +58,12 @@ Rules:
 
 - Small PRs (< 400 changed lines preferred). The PR template is mandatory.
 - Review for correctness, tests, security/privacy, observability, naming in English, copy in pt-BR.
-- AI review agents may comment; a human always approves and merges.
+- Review is between peers and integration belongs to quality. The author never approves or merges their own
+  pull request. A reviewing engineer from another area approves the code; the QA engineer verifies that every
+  acceptance criterion maps to a cited test, runs the gates on the branch, and merges. Pull requests labelled
+  `money` or `pii` need two approvals from different areas before QA merges.
+- A criterion without a test is not met. Manual verification is not a substitute for an automated check.
+- Governance documents (this file, `TEAM.md`, the agent protocol) change through the orchestrator, not the team.
 
 ## 6. Security and privacy
 
