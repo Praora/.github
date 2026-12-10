@@ -29,6 +29,32 @@ Marketplace de consultas e encontros por vídeo: você paga só o tempo conectad
 - **Segurança com gente no comando.** Agentes de IA fazem a rotina; decisões de segurança e dinheiro passam por humanos.
 - **Produção verificada o tempo todo.** Robôs percorrem os fluxos críticos a cada 5 minutos.
 
+## Status e roadmap
+
+| Produto | Fase atual |
+|---|---|
+| **Praora** | Em produção — operação e evolução contínua |
+| **After Hours by Praora** | Fundação (M0) — 7 fases até o GA em jul/2027 |
+
+O acompanhamento é **issue-first**: cada incremento é uma issue com critério de aceite,
+agrupada por milestone e priorizada no board do time.
+
+| Etapa | Janela | Escopo |
+|---|---|---|
+| M0 · Foundation | dez/2026 → jan/2027 | Repos, CI/CD, Vultr + Dokploy, Cloudflare + Kong, observabilidade, esqueleto da API |
+| M1 · Identity & KYC | jan → fev/2027 | Passkeys, KYC em 13 passos, cofre de identidade, age gate |
+| M2 · Wallet & Pix | fev → mar/2027 | Ledger de partidas dobradas, Pix com regra do mesmo CPF, limites, recibos |
+| M3 · Rooms & metering | mar → abr/2027 | Salas LiveKit, medição por segundo, tetos, quedas, shows em grupo |
+| M4 · Performer app & studios | abr → mai/2027 | Onboarding com consentimento, ao vivo, preços, repasse, estúdios |
+| M5 · Backoffice, moderação & agentes | mai → jun/2027 | Console de operação, moderação, revelação de identidade, agentes de IA |
+| M6 · Closed beta & QA | jun → jul/2027 | Sentinel em produção, carga, segurança, pentest, beta fechado, GA |
+
+**Acompanhamento do time** (repositório `after-hours`, privado):
+[board e cronograma](https://github.com/orgs/Praora/projects/1) ·
+[issues](https://github.com/Praora/after-hours/issues) ·
+[milestones](https://github.com/Praora/after-hours/milestones) ·
+[Gantt](https://github.com/Praora/after-hours/blob/main/docs/ROADMAP.md)
+
 ## Documentação
 
 | Documento | O que cobre |
