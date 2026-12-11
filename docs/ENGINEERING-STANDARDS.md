@@ -63,6 +63,12 @@ Rules:
   acceptance criterion maps to a cited test, runs the gates on the branch, and merges. Pull requests labelled
   `money` or `pii` need two approvals from different areas before QA merges.
 - A criterion without a test is not met. Manual verification is not a substitute for an automated check.
+- An absence test must be able to fail. If the fixture cannot produce the violation the test looks for, the
+  test only proves the code does nothing. The proof is not the author's conviction: run the test against the
+  code from before the change and watch it fail. The exempt fixture is the most treacherous case, because the
+  test passes for two reasons and the second hides the first: either nothing was read, or the rule does not
+  apply to what was there. So pick the value the rule actually reports, and say which one in a comment.
+  The same reason is why a `#nosec` without the previous code line in the PR is not proof.
 - Governance documents (this file, `TEAM.md`, the agent protocol) change through the orchestrator, not the team.
 
 ## 6. Security and privacy
