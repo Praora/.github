@@ -62,6 +62,9 @@ Rules:
   pull request. A reviewing engineer from another area approves the code; the QA engineer verifies that every
   acceptance criterion maps to a cited test, runs the gates on the branch, and merges. Pull requests labelled
   `money` or `pii` need two approvals from different areas before QA merges.
+- While every agent commits with one GitHub account, `--approve` is refused by GitHub, so an approval is a review
+  comment that opens with `**Parecer: aprovo.**` and states what was executed, or `**Parecer: peço uma correção antes
+  do merge.**` with the file and line. A review without execution is an opinion.
 - A criterion without a test is not met. Manual verification is not a substitute for an automated check.
 - An absence test must be able to fail. If the fixture cannot produce the violation the test looks for, the
   test only proves the code does nothing. The proof is not the author's conviction: run the test against the
